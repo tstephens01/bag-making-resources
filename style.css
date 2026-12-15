@@ -25,6 +25,46 @@ body {
 .wrap { max-width: 1100px; margin: 0 auto; padding: 0 16px; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
 
+/* Sticky top navigation */
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgba(255, 250, 251, .96);
+  border-bottom: 2px solid var(--rose);
+  box-shadow: 0 2px 10px rgba(143, 26, 74, .08);
+}
+.topbar-inner {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.topbar-inner::-webkit-scrollbar { display: none; }
+.topbar a, .home-btn {
+  color: var(--rose-dark);
+  background: #fff;
+  border: 1px solid var(--pink);
+  border-radius: 999px;
+  padding: 6px 14px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: .95rem;
+  font-family: inherit;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.topbar a:hover, .topbar a:focus, .home-btn:hover, .home-btn:focus {
+  background: var(--blush);
+  border-color: var(--rose);
+}
+.home-btn { background: var(--rose); border-color: var(--rose); color: #fff; }
+.home-btn:hover, .home-btn:focus { background: var(--rose-dark); color: #fff; }
+main section { scroll-margin-top: 64px; }
+
 /* Header */
 .site-header {
   background: linear-gradient(160deg, var(--blush), #ffe3ec 60%, var(--pink));

@@ -153,6 +153,21 @@
     });
   });
 
+  document.getElementById('home-btn').addEventListener('click', function () {
+    state.query = '';
+    state.need = 'all';
+    state.quick = null;
+    state.sort = 'mentions';
+    searchInput.value = '';
+    document.getElementById('sort').value = 'mentions';
+    document.querySelectorAll('.filter-chip').forEach(function (b) {
+      b.classList.toggle('is-active', b.getAttribute('data-need') === 'all');
+    });
+    document.querySelectorAll('.quick-chip').forEach(function (b) { b.classList.remove('is-active'); });
+    render();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
   render();
 
   /* ---------- Purse Roll Yield Calculator ---------- */
