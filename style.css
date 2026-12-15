@@ -97,6 +97,16 @@ h2 { font-size: clamp(1.4rem, 3.5vw, 1.9rem); color: var(--rose-dark); margin: 0
 .h2-note { font-size: .6em; color: var(--muted); font-weight: 500; }
 .section-intro { margin: 0 0 18px; color: var(--muted); max-width: 52em; }
 
+/* About */
+.about-box {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-left: 5px solid var(--rose);
+  border-radius: var(--radius);
+  padding: 20px 22px 8px;
+}
+.about-box p { margin: 0 0 12px; color: #4d3f45; max-width: 60em; }
+
 /* Quick picks */
 .picks-grid {
   display: grid;
